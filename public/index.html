@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Constance — A Growing Tree of Memories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particlesCanvas"></canvas>
+
+<section id="hero">
+  <div class="hero-inner">
+    <div class="cover-wrapper">
+      <div class="cover-frame">
+        <div class="frame-glow"></div>
+        <img id="coverPhoto" src="" alt="Constance">
+      </div>
+    </div>
+    <p class="hero-bday">Happy Birthday</p>
+    <h1 class="hero-title">Constance</h1>
+    <p class="hero-tagline">Every year, a new bloom</p>
+    <div class="hero-divider">
+      <span class="divider-line"></span>
+      <span class="divider-diamond">&#9670;</span>
+      <span class="divider-line"></span>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <svg class="scroll-arrow" viewBox="0 0 24 24" width="24" height="24">
+        <path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="treeSection">
+  <svg id="treeSvg" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div id="photoLayer"></div>
+  <div class="tree-roots">
+    <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+      <path class="root-path" d="M85,0 Q80,20 60,60 Q50,80 20,100"/>
+      <path class="root-path" d="M100,0 Q100,30 100,80 Q100,90 100,100"/>
+      <path class="root-path" d="M115,0 Q120,20 140,60 Q150,80 180,100"/>
+    </svg>
+  </div>
+</section>
+
+<div id="fallStage"></div>
+<div id="splashLayer"></div>
+<div id="fragmentLayer"></div>
+
+<!-- BIRD -->
+<div id="birdStage">
+  <svg id="birdSvg" viewBox="0 0 80 55" width="80" height="55">
+    <g id="birdGroup">
+      <!-- Tail -->
+      <path class="bird-tail" d="M12,28 Q0,20 -4,14 Q2,24 8,30" fill="#b8956e"/>
+      <path class="bird-tail2" d="M12,28 Q-2,28 -6,24 Q0,30 6,32" fill="#a07850"/>
+      <!-- Far wing -->
+      <path class="wing wing-far" d="M30,18 Q20,-5 8,10 Q18,14 28,20" fill="#dcc89e"/>
+      <!-- Body -->
+      <ellipse class="bird-body" cx="30" cy="26" rx="18" ry="13" fill="#d4b87a"/>
+      <!-- Belly -->
+      <ellipse class="bird-belly" cx="34" cy="30" rx="10" ry="7" fill="#f0e0c0"/>
+      <!-- Near wing -->
+      <path class="wing wing-near" d="M35,20 Q50,-2 62,12 Q50,18 38,22" fill="#c4a35a" stroke="#a08030" stroke-width="0.8"/>
+      <!-- Eye -->
+      <circle class="bird-eye" cx="44" cy="20" r="3" fill="#1a1a1a"/>
+      <circle class="bird-eye-hl" cx="45" cy="19" r="1" fill="white"/>
+      <!-- Beak -->
+      <path class="bird-beak" d="M48,22 L62,26 L48,28" fill="#e8a030" stroke="#c08020" stroke-width="0.8"/>
+      <!-- Head crown -->
+      <path class="bird-crown" d="M36,14 Q40,10 46,14" fill="#d4b87a"/>
+      <!-- Feet -->
+      <path class="bird-feet" d="M22,38 L18,44 M22,38 L24,44 M22,38 L20,42" stroke="#c08020" stroke-width="1.2" fill="none"/>
+      <path class="bird-feet" d="M32,38 L28,44 M32,38 L34,44 M32,38 L30,42" stroke="#c08020" stroke-width="1.2" fill="none"/>
+    </g>
+  </svg>
+</div>
+
+<div id="bloom" class="bloom-hidden">
+  <div class="bloom-bg"></div>
+  <button class="bloom-close">&times;</button>
+  <div class="bloom-card">
+    <div class="bloom-year"></div>
+    <div class="bloom-media-wrap">
+      <div class="bloom-media"></div>
+    </div>
+    <div class="bloom-desc"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
